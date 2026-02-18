@@ -1,0 +1,15 @@
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.AssemblyInfoInputs.cache
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.AssemblyInfo.cs
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.csproj.CoreCompileInputs.cache
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.sourcelink.json
+/workspaces/csharp-practice-problems/Looping/bin/Debug/net10.0/Looping
+/workspaces/csharp-practice-problems/Looping/bin/Debug/net10.0/Looping.deps.json
+/workspaces/csharp-practice-problems/Looping/bin/Debug/net10.0/Looping.runtimeconfig.json
+/workspaces/csharp-practice-problems/Looping/bin/Debug/net10.0/Looping.dll
+/workspaces/csharp-practice-problems/Looping/bin/Debug/net10.0/Looping.pdb
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.dll
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/refint/Looping.dll
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.pdb
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/Looping.genruntimeconfig.cache
+/workspaces/csharp-practice-problems/Looping/obj/Debug/net10.0/ref/Looping.dll

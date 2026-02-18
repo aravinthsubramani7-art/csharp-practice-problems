@@ -1,0 +1,15 @@
+/workspaces/csharp-practice-problems/Arrays/bin/Debug/net10.0/Arrays
+/workspaces/csharp-practice-problems/Arrays/bin/Debug/net10.0/Arrays.deps.json
+/workspaces/csharp-practice-problems/Arrays/bin/Debug/net10.0/Arrays.runtimeconfig.json
+/workspaces/csharp-practice-problems/Arrays/bin/Debug/net10.0/Arrays.dll
+/workspaces/csharp-practice-problems/Arrays/bin/Debug/net10.0/Arrays.pdb
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfoInputs.cache
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.AssemblyInfo.cs
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.csproj.CoreCompileInputs.cache
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.sourcelink.json
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.dll
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/refint/Arrays.dll
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.pdb
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/Arrays.genruntimeconfig.cache
+/workspaces/csharp-practice-problems/Arrays/obj/Debug/net10.0/ref/Arrays.dll
