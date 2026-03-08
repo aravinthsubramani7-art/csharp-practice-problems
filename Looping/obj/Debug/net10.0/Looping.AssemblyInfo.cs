@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Looping")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b26dbec2138cf6e64f2aa1cc56258b1e3cdcf4d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c5ac5b076ee98d428345072c9704438ac9bb7e4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Looping")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Looping")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
